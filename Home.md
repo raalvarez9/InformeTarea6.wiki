@@ -2,9 +2,10 @@
 
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo General:
-
+* Conocer sobre los capacitores e inductores mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
 ### 1.2 Objetivo Específico:
-
+* Redactar mediante mapas cada capítulo, para de esta forma comprender de una mejor manera los temas descritos.
+* Aplicar los conocimientos adquiridos de capacitores e inductores para la resolución de los ejercicios propuestos.
 
 ## 2. MARCO TEÓRICO:
 ### 2.1  Introducción a la Corriente y al Voltaje Alternos (CAPITULO 11)
@@ -33,6 +34,8 @@
 ## 4. VIDEO:
 
 ## 5. CONCLUSIONES:
+* Cada capítulo ha sido de mucha importancia para comprender cada tema redactado, de igual manera analizando cada capítulo se puede resolver cada problema planteado de una manera correcta.
+* Los temas de capacitores e inductores han sido de mucha ayuda al momento de resolver ejercicios y problemas acerca de circuitos.
 
 ## 6. BIBLIOGRAFÍA
 Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
